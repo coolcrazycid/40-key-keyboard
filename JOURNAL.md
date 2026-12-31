@@ -20,7 +20,7 @@ Today I started the project and worked on it for around 3 hours. I originally st
 ## Routing Traces
 ![alt text](images/09-pcb-fully-routed.png)
 
-Final PCB
+## Final PCB
 ![alt text](images/08-3d-view-pico-pins.png)
 
 
