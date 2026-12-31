@@ -6,3 +6,6 @@ target
 *.uf2
 
 .DS_Store
+
+# keep the built firmware in the repo
+!keyboard-40.uf2

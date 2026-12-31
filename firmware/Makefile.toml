@@ -17,12 +17,12 @@ install_crate = { crate_name = "cargo-binutils", binary = "cargo", test_arg = [
     "--help",
 ] }
 command = "cargo"
-args = ["objcopy", "--release", "--", "-O", "ihex", "40%_Keyboard.hex"]
+args = ["objcopy", "--release", "--", "-O", "ihex", "keyboard-40.hex"]
 dependencies = ["build"]
 
 [tasks.bin]
 command = "cargo"
-args = ["objcopy", "--release", "--", "-O", "binary", "40%_Keyboard.bin"]
+args = ["objcopy", "--release", "--", "-O", "binary", "keyboard-40.bin"]
 dependencies = ["build"]
 
 [tasks.uf2]
@@ -34,9 +34,9 @@ command = "cargo"
 args = [
     "hex-to-uf2",
     "--input-path",
-    "40%_Keyboard.hex",
+    "keyboard-40.hex",
     "--output-path",
-    "40%_Keyboard.uf2",
+    "keyboard-40.uf2",
     "--family",
     "rp2040",
 ]
